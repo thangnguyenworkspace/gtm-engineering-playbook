@@ -1,0 +1,22 @@
+{
+  "manifestVersion": "1.0",
+  "name": "gtm-engineering-playbook",
+  "description": "A twelve-chapter field manual for AI-assisted go-to-market engineering.",
+  "maturity": "snapshot",
+  "artifactType": "content",
+  "version": "2026-06-28",
+  "license": "CC-BY-4.0",
+  "entryPoints": {
+    "human": "README.md",
+    "agent": "AGENTS.md"
+  },
+  "boundaries": {
+    "always": [],
+    "askFirst": [],
+    "never": ["chapters/**", "README.md", "AGENTS.md"]
+  },
+  "provenance": {
+    "builtWith": "Synthesized from published research, practitioner writing, and AI-lab engineering posts, cross-read against go-to-market operating experience and edited to a fixed house style. Worked examples anonymized; evidence graded inline.",
+    "generatedFiles": []
+  }
+}

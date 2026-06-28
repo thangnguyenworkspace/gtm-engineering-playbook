@@ -1,0 +1,14 @@
+# macOS / OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local scratch (nothing here ships; the payload is the chapters)
+/tmp/
+*.local.md
