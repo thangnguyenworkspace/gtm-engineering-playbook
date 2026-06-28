@@ -1,6 +1,7 @@
 # GTM Engineering Playbook
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![Built with Claude Code](https://img.shields.io/badge/built%20with-Claude%20Code-d97757)](https://claude.com/claude-code)
 
 A field manual for building software around how a company actually sells: twelve chapters on running a modern, AI-assisted go-to-market motion, from the operating principles down to the agent architecture that executes them.
 
@@ -75,6 +76,7 @@ Read Chapter 1 first. It sets the principles that every later chapter applies, a
 gtm-engineering-playbook/
 ├── README.md            what this is, what it proves, how to read (this file)
 ├── AGENTS.md            agent entry: how to ingest and answer questions about the book
+├── CLAUDE.md            Claude Code adapter: a one-line import of AGENTS.md (cannot drift)
 ├── repo-manifest.json   machine-readable manifest: identity, maturity, type, entry points
 ├── LICENSE              CC BY 4.0
 ├── .gitignore           OS cruft and editor files
