@@ -1,12 +1,21 @@
 ---
 title: "Chapter 7: Outbound Plays and Motions"
 audience: both
-summary: "Chapter 07 of the GTM Engineering Playbook, the named cold motions that compose the primitives of Chapters 3 through 6: the three types of cold email, proof-of-work and the permissionless value proposition, the teardown and audit, the blueprint opener, gift-first ABM, the creative-ideas message, signal-triggered outbound, the artifact as channel, and the optimize-the-cold-machine versus graduate-out-of-it tension."
+summary: "The named cold motions that compose the primitives of Chapters 3 to 6, for when a question concerns outbound plays."
+contents:
+  - "the three types of cold email"
+  - "proof-of-work and the permissionless value proposition"
+  - "the teardown and audit"
+  - "the blueprint opener"
+  - "gift-first ABM"
+  - "the creative-ideas message"
+  - "signal-triggered outbound"
+  - "the artifact as channel"
+  - "optimize-the-cold-machine versus graduate-out-of-it"
+tier: 1
 status: stable
-version: 1.0
-chapter: 07
-tags: [gtm, playbook, outbound, plays, motions, proof-of-work, signal-triggered]
 last_updated: 2026-06-28
+tags: [gtm, playbook, outbound, plays, motions, proof-of-work, signal-triggered]
 ---
 
 # Chapter 7: Outbound Plays and Motions

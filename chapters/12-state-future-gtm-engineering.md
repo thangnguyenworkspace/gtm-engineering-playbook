@@ -1,12 +1,20 @@
 ---
 title: "Chapter 12: The State and Future of GTM Engineering"
 audience: both
-summary: "Chapter 12 of the GTM Engineering Playbook, the discipline itself: what GTM engineering is and the judgment-versus-execution split that defines it, its fifteen-year practical history and vendor-minted title, the fractured role and the judgment-and-taste skill bar, the adoption gap, the autonomous-rep cautionary tale, the seat-to-usage-to-outcome pricing trajectory, service-as-software and the shrinking team, and the buyer-side shifts (AI-answer discovery, pre-decided evaluation, evidence-engineering and agent-led growth) that reshape every motion in the book."
+summary: "The discipline itself and where it is heading, for when a question concerns the state or future of GTM engineering."
+contents:
+  - "what GTM engineering is and the judgment-versus-execution split"
+  - "its practical history and vendor-minted title"
+  - "the fractured role and the judgment-and-taste skill bar"
+  - "the adoption gap"
+  - "the autonomous-rep cautionary tale"
+  - "the seat-to-usage-to-outcome pricing trajectory"
+  - "service-as-software and the shrinking team"
+  - "the buyer-side shifts"
+tier: 1
 status: stable
-version: 1.0
-chapter: 12
-tags: [gtm, playbook, state, future, discipline, ai-native-gtm]
 last_updated: 2026-06-28
+tags: [gtm, playbook, state, future, discipline, ai-native-gtm]
 ---
 
 # Chapter 12: The State and Future of GTM Engineering

@@ -1,12 +1,21 @@
 ---
 title: "Chapter 11: Tooling Landscape and Build-versus-Buy"
 audience: both
-summary: "Chapter 11 of the GTM Engineering Playbook, the market you buy from: the layered view of the stack, the commodity-versus-differentiated test, the per-layer build-versus-buy ledger, the contested orchestration middle, the consolidation-versus-composition dynamic and the seat-to-usage-to-outcome pricing shift, agentic experience as a buy-criterion, how to read a landscape contaminated by commercial interest, and continuity and lock-in risk."
+summary: "The market you buy from, for when a question concerns the tooling landscape or build-versus-buy."
+contents:
+  - "the layered view of the stack"
+  - "the commodity-versus-differentiated test"
+  - "the per-layer build-versus-buy ledger"
+  - "the contested orchestration middle"
+  - "consolidation versus composition"
+  - "the seat-to-usage-to-outcome pricing shift"
+  - "agentic experience as a buy-criterion"
+  - "reading a landscape contaminated by commercial interest"
+  - "continuity and lock-in risk"
+tier: 1
 status: stable
-version: 1.0
-chapter: 11
-tags: [gtm, playbook, tooling, landscape, build-vs-buy, market, pricing]
 last_updated: 2026-06-28
+tags: [gtm, playbook, tooling, landscape, build-vs-buy, market, pricing]
 ---
 
 # Chapter 11: Tooling Landscape and Build-versus-Buy

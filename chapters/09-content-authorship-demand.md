@@ -1,12 +1,20 @@
 ---
 title: "Chapter 9: Content, Authorship, and Demand Creation"
 audience: both
-summary: "Chapter 09 of the GTM Engineering Playbook, the demand side of go-to-market: demand generation versus lead generation, founder-led content as a pipeline channel, how a brand gets cited by an answer engine, employee-generated content and the team-as-creators layer, the content production system and its quality gate, organic distribution and channel concentration, the ungated-to-gated-to-outbound bridge, and the strategic fork between optimizing cold outbound and graduating out of it."
+summary: "The demand side of go-to-market, for when a question concerns content, authorship, or demand creation."
+contents:
+  - "demand generation versus lead generation"
+  - "founder-led content as a pipeline channel"
+  - "getting cited by an answer engine"
+  - "employee-generated content"
+  - "the content production system and its quality gate"
+  - "organic distribution and channel concentration"
+  - "the ungated-to-gated-to-outbound bridge"
+  - "optimize cold outbound versus graduate out of it"
+tier: 1
 status: stable
-version: 1.0
-chapter: 09
-tags: [gtm, playbook, content, authorship, demand-generation, aeo, founder-led]
 last_updated: 2026-06-28
+tags: [gtm, playbook, content, authorship, demand-generation, aeo, founder-led]
 ---
 
 # Chapter 9: Content, Authorship, and Demand Creation

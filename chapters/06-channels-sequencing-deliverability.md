@@ -1,12 +1,22 @@
 ---
 title: "Chapter 6: Channels, Sequencing, and Deliverability"
 audience: both
-summary: "Chapter 06 of the GTM Engineering Playbook, the delivery layer between a finished message and a reply: which channel carries it and in what order, the cadence and send timing that govern a sequence, the performance baselines and how to read them, LinkedIn mechanics, the SPF/DKIM/DMARC-plus-alignment authentication regime, reputation and blocklists, the warm-up and fleet question, verification as a deliverability gate, and the human send boundary, all read through the volume-conditional lens that separates a high-throughput rule from a low-volume one."
+summary: "The delivery layer between a finished message and a reply, for when a question concerns channels or deliverability."
+contents:
+  - "channel choice and order"
+  - "cadence and send timing"
+  - "performance baselines"
+  - "LinkedIn mechanics"
+  - "SPF/DKIM/DMARC-plus-alignment authentication"
+  - "reputation and blocklists"
+  - "warm-up and the fleet question"
+  - "verification as a deliverability gate"
+  - "the human send boundary"
+  - "the volume-conditional lens"
+tier: 1
 status: stable
-version: 1.0
-chapter: 06
-tags: [gtm, playbook, channels, sequencing, deliverability, cadence, authentication]
 last_updated: 2026-06-28
+tags: [gtm, playbook, channels, sequencing, deliverability, cadence, authentication]
 ---
 
 # Chapter 6: Channels, Sequencing, and Deliverability

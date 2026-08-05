@@ -1,12 +1,18 @@
 ---
 title: "Chapter 2: Strategy, Offer, and Positioning"
 audience: both
-summary: "Chapter 02 of the GTM Engineering Playbook: the strategy layer upstream of any outreach, what you sell, to whom, and how you describe it. Offer quality as the dominant lever, ability to pay and market timing, positioning as solving for the customer, story-as-strategy, and the diagnose-before-tactic gate with its three-lever revenue triage."
+summary: "The strategy layer upstream of any outreach, for when a question concerns what you sell, to whom, or how you position it."
+contents:
+  - "offer quality as the dominant lever"
+  - "ability to pay and market timing"
+  - "positioning as solving for the customer"
+  - "story-as-strategy"
+  - "the diagnose-before-tactic gate"
+  - "the three-lever revenue triage"
+tier: 1
 status: stable
-version: 1.0
-chapter: 02
-tags: [gtm, playbook, strategy, offer, positioning]
 last_updated: 2026-06-28
+tags: [gtm, playbook, strategy, offer, positioning]
 ---
 
 # Chapter 2: Strategy, Offer, and Positioning

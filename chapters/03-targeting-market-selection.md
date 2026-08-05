@@ -1,12 +1,21 @@
 ---
 title: "Chapter 3: Targeting and Market Selection"
 audience: both
-summary: "Chapter 03 of the GTM Engineering Playbook, the worked mechanics of building and ranking the account set: ICP versus TAM, define-do-not-filter, segmenting by who a company sells to, sourcing by merging cheap disjoint sources, signals as a prioritization input, the fit-times-intent scoring model with auditable output, the score-before-you-pay cost gate, tiering as the contact decision, and the economics that keep the list deliberately small."
+summary: "The worked mechanics of building and ranking the account set, for when a question concerns targeting."
+contents:
+  - "ICP versus TAM"
+  - "define-do-not-filter"
+  - "segmenting by who a company sells to"
+  - "sourcing by merging cheap disjoint sources"
+  - "signals as a prioritization input"
+  - "the fit-times-intent scoring model"
+  - "the score-before-you-pay cost gate"
+  - "tiering as the contact decision"
+  - "the economics of a small list"
+tier: 1
 status: stable
-version: 1.0
-chapter: 03
-tags: [gtm, playbook, targeting, market-selection, icp, tam]
 last_updated: 2026-06-28
+tags: [gtm, playbook, targeting, market-selection, icp, tam]
 ---
 
 # Chapter 3: Targeting and Market Selection

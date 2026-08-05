@@ -1,12 +1,24 @@
 ---
 title: "Chapter 10: GTM Engineering and Architecture"
 audience: both
-summary: "Chapter 10 of the GTM Engineering Playbook, how the machine is built: the buy-the-commodity-build-the-context thesis, the coding-agent substrate, MCP as a primitive with its human gate, the context-OS as the moat asset, file-based state, agent role-splits, open and closed agents, hooks versus instructions and the send-gate, the eval and glass-box quality layer, the primitive/skill/play library grammar, the write-back loop that makes the system compound, and the per-layer build-versus-buy philosophy."
+summary: "How the machine is built, for when a question concerns GTM engineering architecture."
+contents:
+  - "buy-the-commodity-build-the-context"
+  - "the coding-agent substrate"
+  - "MCP as a primitive with its human gate"
+  - "the context-OS as moat asset"
+  - "file-based state"
+  - "agent role-splits"
+  - "open and closed agents"
+  - "hooks versus instructions and the send-gate"
+  - "the eval and glass-box quality layer"
+  - "the primitive/skill/play library grammar"
+  - "the write-back loop"
+  - "per-layer build-versus-buy"
+tier: 1
 status: stable
-version: 1.0
-chapter: 10
-tags: [gtm, playbook, gtm-engineering, architecture, context-os, evals, build-vs-buy]
 last_updated: 2026-06-28
+tags: [gtm, playbook, gtm-engineering, architecture, context-os, evals, build-vs-buy]
 ---
 
 # Chapter 10: GTM Engineering and Architecture

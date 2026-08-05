@@ -1,12 +1,26 @@
 ---
 title: "Chapter 8: Conversion, Pipeline, and Measurement"
 audience: both
-summary: "Chapter 08 of the GTM Engineering Playbook, everything after the send: the always-on reply window, reply classification, soft-yes-to-held-meeting scheduling and show-rate, objection handling and the indecision problem, qualification without theatre, the conversion lifecycle and the win-notes loop, honest reply-rate baselines and the vanity-metric trap, the funnel below the reply with denominators, per-signal conversion economics, proxy conversion for long cycles, the AI-versus-human-versus-hybrid cost ledger, unit economics, deliverability as a conversion gate, and the documented conversion outcomes of work-sample plays."
+summary: "Everything after the send, from reply handling to conversion economics, for when a question concerns pipeline or measurement."
+contents:
+  - "the always-on reply window"
+  - "reply classification"
+  - "scheduling and show-rate"
+  - "objection handling and indecision"
+  - "qualification without theatre"
+  - "the conversion lifecycle and win-notes loop"
+  - "honest reply-rate baselines and the vanity-metric trap"
+  - "the funnel with denominators"
+  - "per-signal conversion economics"
+  - "proxy conversion for long cycles"
+  - "the AI-versus-human-versus-hybrid cost ledger"
+  - "unit economics"
+  - "deliverability as a conversion gate"
+  - "work-sample play outcomes"
+tier: 1
 status: stable
-version: 1.0
-chapter: 08
-tags: [gtm, playbook, conversion, pipeline, measurement, reply-handling, benchmarks]
 last_updated: 2026-06-28
+tags: [gtm, playbook, conversion, pipeline, measurement, reply-handling, benchmarks]
 ---
 
 # Chapter 8: Conversion, Pipeline, and Measurement

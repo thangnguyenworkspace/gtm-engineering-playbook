@@ -1,12 +1,22 @@
 ---
 title: "Chapter 1: Foundations and Operating Principles"
 audience: both
-summary: "Chapter 01 of the GTM Engineering Playbook, the cross-cutting operating principles that grade every later chapter: the multiplier rule, selection beats wording, situation beats context, accuracy as a floor, the moat, evidence discipline, the autonomy boundary, the grain rule, and validate-by-hand-then-automate, closing on the cold-machine-vs-graduation tension."
+summary: "The cross-cutting operating principles that grade every later chapter, for when a question is about why a later rule exists."
+contents:
+  - "the multiplier rule"
+  - "selection beats wording"
+  - "situation beats context"
+  - "accuracy as a floor"
+  - "the moat"
+  - "evidence discipline"
+  - "the autonomy boundary"
+  - "the grain rule"
+  - "validate-by-hand-then-automate"
+  - "the cold-machine-vs-graduation tension"
+tier: 1
 status: stable
-version: 1.0
-chapter: 01
-tags: [gtm, playbook, foundations, operating-principles]
 last_updated: 2026-06-28
+tags: [gtm, playbook, foundations, operating-principles]
 ---
 
 # Chapter 1: Foundations and Operating Principles

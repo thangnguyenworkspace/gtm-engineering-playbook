@@ -1,12 +1,20 @@
 ---
 title: "Chapter 5: Messaging and Outreach Craft"
 audience: both
-summary: "Chapter 05 of the GTM Engineering Playbook, the craft of a single outbound message: why craft is the weakest lever, the slop failure modes the modern reader screens for, personalization depth and the removability test, the outputs-not-compliments bar, copy mechanics for subject, body, length and call to action, voice encoding, the grounding floor, and the pre-send copy rubric that decides whether a human ships a draft."
+summary: "The craft of a single outbound message, for when a question concerns messaging or copy."
+contents:
+  - "why craft is the weakest lever"
+  - "the slop failure modes"
+  - "personalization depth and the removability test"
+  - "the outputs-not-compliments bar"
+  - "copy mechanics for subject, body, length, and CTA"
+  - "voice encoding"
+  - "the grounding floor"
+  - "the pre-send copy rubric"
+tier: 1
 status: stable
-version: 1.0
-chapter: 05
-tags: [gtm, playbook, messaging, outreach, copy, personalization, voice, anti-ai-tell]
 last_updated: 2026-06-28
+tags: [gtm, playbook, messaging, outreach, copy, personalization, voice, anti-ai-tell]
 ---
 
 # Chapter 5: Messaging and Outreach Craft

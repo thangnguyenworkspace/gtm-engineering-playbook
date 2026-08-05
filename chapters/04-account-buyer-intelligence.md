@@ -1,12 +1,19 @@
 ---
 title: "Chapter 4: Account and Buyer Intelligence"
 audience: both
-summary: "Chapter 04 of the GTM Engineering Playbook, the research layer of go-to-market: signal and trigger detection with freshness-decay, the coverage-experiment discipline that validates a signal source before you build on it, enrichment and the waterfall, identity verification and the grounding floor, inferring the ICP from public surfaces, novelty and customer exclusion, and the modern buyer as an intelligence input."
+summary: "The research layer that changes what you say, for when a question concerns account or buyer intelligence."
+contents:
+  - "signal and trigger detection with freshness-decay"
+  - "the coverage-experiment discipline"
+  - "enrichment and the waterfall"
+  - "identity verification and the grounding floor"
+  - "inferring the ICP from public surfaces"
+  - "novelty and customer exclusion"
+  - "the modern buyer as an intelligence input"
+tier: 1
 status: stable
-version: 1.0
-chapter: 04
-tags: [gtm, playbook, account-intelligence, buyer-intelligence, signals, enrichment]
 last_updated: 2026-06-28
+tags: [gtm, playbook, account-intelligence, buyer-intelligence, signals, enrichment]
 ---
 
 # Chapter 4: Account and Buyer Intelligence

@@ -5,7 +5,7 @@
 
 > A field manual for building software around how a company actually sells: twelve chapters on running a modern, AI-assisted go-to-market motion, from the operating principles down to the agent architecture that executes them.
 
-**Status: a frozen snapshot, version 1.0. Published to be read and cited, not maintained.** Roughly 129,000 words across twelve chapters.
+**Status: a frozen snapshot (2026-06-28). Published to be read and cited, not maintained.** Roughly 129,000 words across twelve chapters.
 
 ## 💡 Why it exists
 
@@ -13,9 +13,23 @@ Most writing on AI go-to-market is sold by people who also sell the tooling, so 
 
 It is written for two readers at once. A person reads it to learn the discipline. An agent ingests it to answer questions about how a particular stage of the motion should be built. The repository is structured so both can find what they need (see [AGENTS.md](AGENTS.md) for the agent's entry point).
 
-## 📦 What you get
+## 📦 What you bring / what you get
 
-Twelve chapters in reading order, each self-contained but cross-referenced, moving from judgment to mechanics to architecture:
+| You bring | You get |
+|---|---|
+| A question about a stage of the GTM motion, or an afternoon to read | Twelve chapters (~129,000 words) in reading order, evidence graded inline, readable by a person and by an agent alike |
+
+## 🧾 A sample of the writing
+
+From Chapter 1, §1.0 (The Multiplier Principle), verbatim:
+
+> The single most load-bearing idea in this entire field is also the one most often ignored in practice. **Automation amplifies a sales motion that already works. It does not invent one that does not.**
+>
+> A working motion has a few definite parts: a known group of buyers, a message that has been tested on them and produces some response, a channel that reaches them, and enough measurement that you can tell a good week from a bad one. When those parts exist, AI and orchestration let you run the motion at a scale, or a depth, that a human team could not afford.
+
+## 📖 What's inside
+
+Read Chapter 1 first; it sets the principles every later chapter applies, and the funnel chapters make sense only against them. After that, read in order or sample by stage, since each chapter names where it connects to the others. An agent should read [AGENTS.md](AGENTS.md), then load only the single chapter a question concerns rather than the whole book.
 
 | # | Chapter | What it covers |
 |---|---------|----------------|
@@ -32,19 +46,9 @@ Twelve chapters in reading order, each self-contained but cross-referenced, movi
 | 11 | [Tooling Landscape and Build-versus-Buy](chapters/11-tooling-landscape-build-vs-buy.md) | A per-layer decision, not one platform bet. |
 | 12 | [The State and Future of GTM Engineering](chapters/12-state-future-gtm-engineering.md) | Where the discipline is and where it is heading. |
 
-## 🧾 A sample of the writing
-
-The following is an excerpt from Chapter 1, unedited:
-
-> The single most load-bearing idea in this entire field is also the one most often ignored in practice. Automation amplifies a sales motion that already works. It does not invent one that does not. [...] The clearest evidence for this principle is in the failure record, not the success stories. The category of fully autonomous AI sales agents, sold as a replacement for human reps, has churned at rates that only make sense if you read them through the multiplier lens.
-
 ## 🏗️ How it was made
 
-This is a synthesis, and it says so plainly. It was built from a large body of published research, practitioner writing, and AI-lab engineering posts, cross-read against go-to-market operating experience, then edited to a single house style. Where a number is vendor-sourced or rests on a single origin, the chapter says so and treats the direction as more trustworthy than the figure. The aim was a playbook that states its reasoning and grades its own evidence, not a collection of confident claims. The worked examples are anonymized on purpose: the durable lesson is the pattern, not the brand name.
-
-## 📖 How to read it
-
-Read Chapter 1 first. It sets the principles that every later chapter applies, and the funnel chapters make sense only against them. After that the chapters can be read in order or sampled by stage, since each names where it connects to the others. An agent pointed at this repository should read [AGENTS.md](AGENTS.md), then load the single chapter a question concerns rather than the whole book.
+This is a synthesis, and it says so plainly. It was built from a large body of published research, practitioner writing, and AI-lab engineering posts, cross-read against go-to-market operating experience, then edited to a single house style. The operating judgment in Chapter 1 is first-hand, drawn from running the motion; the stage-by-stage mechanics are synthesized from the cross-read sources and graded as such. Where a number is vendor-sourced or rests on a single origin, the chapter says so and treats the direction as more trustworthy than the figure. The aim was a playbook that states its reasoning and grades its own evidence, not a collection of confident claims. The worked examples are anonymized on purpose: the durable lesson is the pattern, not the brand name.
 
 ## 🧠 Design decisions
 
