@@ -37,3 +37,5 @@ Rules an answer built from this book must honor, each checkable against the text
 ## Status & provenance
 
 Frozen snapshot, `content` type, version `snapshot-2026-06-28`; published to be read and cited, not maintained; issues and PRs are not watched. The book is a synthesis: built from published research, practitioner writing, and AI-lab engineering posts, cross-read against go-to-market operating experience and edited to one house style, with worked examples anonymized and evidence graded inline. The operating judgment in Chapter 1 draws on first-hand go-to-market experience; the stage mechanics are synthesized from the cross-read sources. The raw source corpus is research scaffolding kept private. `CLAUDE.md` is an import shim over this file, not separately maintained content.
+
+Attribution: Copyright 2026 David Nguyen, licensed [CC BY 4.0](LICENSE). The licence permits sharing and adapting, including commercially, with attribution; cite the author and link the licence. Stated here because an agent reading only this surface would otherwise know the work requires attribution without knowing whom to attribute it to.
